@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Zain — Portfolio</title>
+  <link rel="stylesheet" href="portfolio.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="hero">
+    <div class="overlay"></div>
+    <div class="container">
+      <nav class="nav">
+        <div class="brand">Zain</div>
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="hero-content">
+        <h1>Hi, I'm <span class="accent">Zain</span></h1>
+        <p class="lead">A motivated intermediate-level professional from Jamshoro building beautiful web experiences and learning new skills every day.</p>
+        <div class="meta">
+          <span>Location: Jamshoro</span>
+          <span>Qualification: Intermediate</span>
+        </div>
+        <div class="cta">
+          <a href="#contact" class="btn">Get in touch</a>
+          <a href="#projects" class="btn-outline">View projects</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="about" class="section about">
+      <div class="container grid">
+        <div class="card">
+          <h2>About Me</h2>
+          <p>I'm Zain from Jamshoro. I have completed my Intermediate and I'm passionate about web design, digital marketing basics, and building real projects that solve problems. I love clean UI, fast websites and continuous learning.</p>
+        </div>
+        <div class="card">
+          <h2>What I do</h2>
+          <ul>
+            <li>Responsive website design (HTML, CSS, JavaScript)</li>
+            <li>Basic digital marketing setup (social profiles, simple campaigns)</li>
+            <li>Portfolio & landing page creation</li>
+            <li>Continuous learning — improving with each project</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section skills">
+      <div class="container">
+        <h2>Skills</h2>
+        <div class="skill-list">
+          <div class="skill">HTML &nbsp; <span class="pill">Advanced</span></div>
+          <div class="skill">CSS &nbsp; <span class="pill">Advanced</span></div>
+          <div class="skill">JavaScript &nbsp; <span class="pill">Intermediate</span></div>
+          <div class="skill">Responsive Design &nbsp; <span class="pill">Advanced</span></div>
+          <div class="skill">Basic Digital Marketing &nbsp; <span class="pill">Intermediate</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section projects">
+      <div class="container">
+        <h2>Selected Projects</h2>
+        <div class="projects-grid">
+          <!-- Project cards: update with real links/screenshots later -->
+          <article class="project">
+            <div class="project-thumb" style="background-image: url('https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1200&q=60');"></div>
+            <div class="project-body">
+              <h3>Personal Portfolio</h3>
+              <p>A responsive portfolio built with clean HTML & CSS. Focus on performance and accessibility.</p>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="project-thumb" style="background-image: url('https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=1200&q=60');"></div>
+            <div class="project-body">
+              <h3>Landing Page</h3>
+              <p>A conversion-focused landing page template for services and freelancers.</p>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="project-thumb" style="background-image: url('https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1200&q=60');"></div>
+            <div class="project-body">
+              <h3>Simple E‑store Mockup</h3>
+              <p>Design and layout for a small e-commerce store (product grid, cart UI mockup).</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <div class="container">
+        <h2>Contact</h2>
+        <p>If you'd like to work together or want to see my full CV, contact me:</p>
+        <ul class="contact-list">
+          <li><strong>Location:</strong> Jamshoro, Sindh (Mehran Society)</li>
+          <li><strong>Phone:</strong> 0311-1388743</li>
+          <li><strong>Email:</strong> bikeop2022@gmail.com</li>
+        </ul>
+        <p class="small">Tip: Replace the placeholder projects with screenshots and project links to make this portfolio truly yours.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© <span id="year"></span> Zain — Built with care. — Jamshoro</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

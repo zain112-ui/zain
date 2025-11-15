@@ -1,0 +1,45 @@
+/* menu.css */
+:root{
+  --bg: #f7f7fb;
+  --card: #ffffff;
+  --accent: #d97706;
+  --muted: #6b7280;
+  --text: #0f172a;
+  --radius: 14px;
+}
+
+
+body{
+  font-family:system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial;
+  background:url('bg-food.jpg') center/cover fixed no-repeat;
+  color:var(--text);
+  line-height:1.45;
+  background-image: url(https://t4.ftcdn.net/jpg/06/58/43/65/360_F_658436525_GN0zI0PnAkDdSmAdmjG6CzJZlb2Ti0fK.jpg);
+}
+
+.hero-img{
+  width:100%;
+  border-radius:14px;
+  margin-bottom:20px;
+}
+
+.card-img{
+  width:100%;
+  height:150px;
+  object-fit:cover;
+  border-radius:var(--radius);
+  margin-bottom:10px;
+}
+
+.menu-wrap{max-width:1100px;margin:32px auto;padding:28px}
+.menu-header{display:flex;justify-content:space-between;align-items:center;padding:20px;background:rgba(255,255,255,0.6);backdrop-filter:blur(4px);border-radius:18px;margin-bottom:18px}
+.brand h1{font-size:clamp(20px,3vw,32px);letter-spacing:0.6px}
+.brand .tagline{color:var(--muted);font-size:13px;margin-top:6px}
+.meta{color:var(--muted);text-align:right;font-size:14px}
+
+.menu-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.menu-card{background:rgba(255,255,255,0.8);backdrop-filter:blur(6px);border-radius:var(--radius);padding:18px;box-shadow:0 6px 18px rgba(15,23,42,0.06);}
+.section-title{font-size:18px;margin-bottom:10px;color:var(--accent)}
+
+.menu-footer{text-align:center;color:var(--muted);margin-top:20px}
+.menu-footer .small{font-size:12px;margin-top:6px}

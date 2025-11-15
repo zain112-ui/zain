@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>News & Events - MUET</title>
+    <meta name="description" content="Stay updated with the latest news and events at MUET">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <!-- Enhanced Header -->
+<header>
+    <div class="header-top">
+        <div class="container">
+            <div class="header-contact">
+                <span><i class="fas fa-phone"></i> +92-22-2772250-73</span>
+                <span><i class="fas fa-envelope"></i> info@muet.edu.pk</span>
+                <span><i class="fas fa-map-marker-alt"></i> Jamshoro, Sindh, Pakistan</span>
+            </div>
+            <div class="header-social">
+                <a href="#" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" title="Twitter"><i class="fab fa-twitter"></i></a>
+                <a href="#" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#" title="YouTube"><i class="fab fa-youtube"></i></a>
+            </div>
+        </div>
+    </div>
+    <div class="header-main">
+        <div class="container">
+            <div class="logo">
+                <img src="https://th.bing.com/th/id/OIP.hd5TU1ERZIP893cSsVLunwAAAA?w=226&h=176&c=7&r=0&o=7&cb=ucfimg2&pid=1.7&rm=3&ucfimg=1" alt="MUET Logo">
+                <div class="logo-text">
+                    <h1>MEHRAN UNIVERSITY</h1>
+                    <p>Excellence in Engineering & Technology</p>
+                </div>
+            </div>
+            
+            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            
+            <nav id="mainNav">
+                <button class="close-menu" id="closeMenuBtn" aria-label="Close menu">
+                    <i class="fas fa-times"></i>
+                </button>
+                <ul>
+                    <li><a href="index.html" class="active"><i class="fas fa-home"></i> Home</a></li>
+                    
+                    <li class="has-dropdown">
+                        <a href="#"><i class="fas fa-graduation-cap"></i> Academics <i class="fas fa-chevron-down"></i></a>
+                        <ul class="dropdown">
+                            <li><a href="#">Undergraduate Programs</a></li>
+                            <li><a href="#">Graduate Programs</a></li>
+                            <li><a href="#">Doctoral Programs</a></li>
+                            <li><a href="#">Faculties & Departments</a></li>
+                            <li><a href="#">Academic Calendar</a></li>
+                        </ul>
+                    </li>
+                    
+                    <li class="has-dropdown">
+                        <a href="#"><i class="fas fa-users"></i> Admissions <i class="fas fa-chevron-down"></i></a>
+                        <ul class="dropdown">
+                            <li><a href="#">Apply Online</a></li>
+                            <li><a href="#">Admission Requirements</a></li>
+                            <li><a href="#">Fee Structure</a></li>
+                            <li><a href="#">Scholarships</a></li>
+                            <li><a href="#">Prospectus</a></li>
+                        </ul>
+                    </li>
+                    
+                    <li><a href="research.html"><i class="fas fa-flask"></i> Research</a></li>
+                    
+                    <li class="has-dropdown">
+                        <a href="#"><i class="fas fa-building"></i> University <i class="fas fa-chevron-down"></i></a>
+                        <ul class="dropdown">
+                            <li><a href="#">About MUET</a></li>
+                            <li><a href="#">Vision & Mission</a></li>
+                            <li><a href="#">Administration</a></li>
+                            <li><a href="#">Campus Life</a></li>
+                            <li><a href="#">Contact Us</a></li>
+                        </ul>
+                    </li>
+                    
+                    <li><a href="news.html"><i class="fas fa-newspaper"></i> News & Events</a></li>
+                    
+                    <li><a href="#" class="btn"><i class="fas fa-download"></i> Portal</a></li>
+                </ul>
+            </nav>
+            <div class="overlay" id="overlay"></div>
+        </div>
+    </div>
+</header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- News Hero -->
+        <section class="hero">
+            <div class="container">
+                <h2>News & Events</h2>
+                <p>Stay connected with the latest happenings at MUET</p>
+            </div>
+        </section>
+
+        <!-- News Section -->
+        <section class="section">
+            <div class="container">
+                <div class="news-section">
+                    <h2 class="section-title">Latest News</h2>
+                    <div class="news-grid" id="newsGrid">
+                        <!-- News items will be populated by JavaScript -->
+                    </div>
+                    <div class="pagination" id="newsPagination">
+                        <!-- Pagination will be generated by JavaScript -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Events Section -->
+        <section class="section highlights">
+            <div class="container">
+                <div class="events-section">
+                    <h2 class="section-title">Upcoming Events</h2>
+                    <div class="events-tabs" id="eventsTabs">
+                        <div class="events-tab active" data-tab="upcoming">Upcoming Events</div>
+                        <div class="events-tab" data-tab="past">Past Events</div>
+                    </div>
+                    <div class="events-list" id="eventsList">
+                        <!-- Events will be populated by JavaScript -->
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>About MUET</h3>
+                    <p>Mehran University of Engineering and Technology is a public research university located in Jamshoro, Sindh, Pakistan.</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="research.html">Research & Innovation</a></li>
+                        <li><a href="news.html">News & Events</a></li>
+                        <li><a href="#">Admissions</a></li>
+                        <li><a href="#">Academics</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Contact Info</h3>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> Mehran UET, Jamshoro, Sindh, Pakistan</li>
+                        <li><i class="fas fa-phone"></i> +92-22-2772250-73</li>
+                        <li><i class="fas fa-envelope"></i> info@muet.edu.pk</li>
+                        <li><i class="fas fa-clock"></i> Mon - Fri: 9:00 AM - 5:00 PM</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Mehran University of Engineering and Technology. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="scirpt.js"></script>
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</body>
+</html>

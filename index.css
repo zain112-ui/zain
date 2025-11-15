@@ -1,0 +1,79 @@
+/* ===== Global Styling ===== */
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: Arial, sans-serif;
+}
+
+body{
+  background:#f4f4f4;
+  color:#333;
+}
+
+.container{
+  width:90%;
+  margin:auto;
+}
+
+/* ===== Navigation Bar ===== */
+nav{
+  background:#222;
+  padding:15px 0;
+}
+
+nav ul{
+  list-style:none;
+  display:flex;
+  justify-content:center;
+  gap:25px;
+}
+
+nav ul li a{
+  color:#fff;
+  text-decoration:none;
+  font-size:17px;
+  text-transform:uppercase;
+  transition:0.3s;
+}
+
+nav ul li a:hover{
+  color:#00aaff;
+}
+
+/* ===== Hero Section ===== */
+.hero{
+  padding:70px 0;
+  text-align:center;
+  background:url('https://images.unsplash.com/photo-1522199710521-72d69614c702') center/cover; 
+  color:#fff;
+}
+
+.hero h1{
+  font-size:45px;
+  margin-bottom:10px;
+}
+
+.hero p{
+  font-size:20px;
+}
+
+/* ===== Content Section ===== */
+section{
+  padding:40px 0;
+}
+
+h2{
+  text-align:center;
+  margin-bottom:20px;
+  color:#222;
+}
+
+/* ===== Footer ===== */
+footer{
+  background:#222;
+  color:#fff;
+  text-align:center;
+  padding:15px 0;
+  margin-top:30px;
+}

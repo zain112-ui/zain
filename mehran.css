@@ -1,0 +1,50 @@
+/* Basic styles inspired by classic university site */
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--primary:#1e3a8a;--accent:#0ea5a4;--muted:#6b7280}
+body{font-family: Arial, Helvetica, sans-serif;color:#111;background:#fff}
+.container{max-width:1100px;margin:0 auto;padding:18px}
+
+/* Topbar */
+.topbar{background:#0f172a;color:#fff;padding:6px 0;font-size:14px}
+.topbar .container{display:flex;justify-content:space-between}
+
+/* Brand */
+.brandbar{display:flex;align-items:center;gap:18px;padding:14px 0}
+.logo{font-weight:800;color:var(--primary);background:#e6eefc;padding:10px 14px;border-radius:6px}
+.title h1{font-size:1.25rem;margin-bottom:4px}
+.title .tag{color:var(--muted);font-size:0.9rem}
+
+/* Nav */
+.main-nav{margin-left:auto}
+.main-nav ul{display:flex;gap:12px;list-style:none}
+.main-nav a{text-decoration:none;color:#0f172a;padding:8px 10px;border-radius:6px}
+.main-nav a:hover{background:#eef2ff}
+
+/* Hero */
+.hero{background:linear-gradient(90deg,#eef2ff,#fff);padding:36px 0}
+.hero-grid{display:grid;grid-template-columns:1fr 360px;gap:20px;align-items:center}
+.hero-text h2{font-size:2rem;color:var(--primary);margin-bottom:8px}
+.hero-text p{color:var(--muted);margin-bottom:12px}
+.btn{display:inline-block;padding:10px 16px;border-radius:6px;background:var(--primary);color:#fff;text-decoration:none}
+.btn.outline{background:transparent;color:var(--primary);border:1px solid #dbeafe;margin-left:8px}
+
+.photo{height:180px;background:#c7d2fe;border-radius:8px;display:flex;align-items:center;justify-content:center;color:#1e293b}
+
+/* Sections */
+section{padding:28px 0}
+.cards .grid,.departments .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.card{background:#fff;border:1px solid #eef2ff;padding:16px;border-radius:8px;box-shadow:0 4px 12px rgba(2,6,23,0.03)}
+.admissions .ad-list{margin-top:10px;list-style:disc;padding-left:20px;color:var(--muted)}
+.departments .dept{background:#f8fafc;padding:12px;border-radius:8px;border:1px solid #eef2ff;text-align:center}
+
+/* Footer */
+.site-footer{background:#0f172a;color:#fff;padding:16px}
+.footer-grid{display:flex;justify-content:space-between;align-items:center}
+.site-footer a{color:#93c5fd;text-decoration:none;margin-left:12px}
+
+/* Responsive */
+@media(max-width:900px){
+  .hero-grid{grid-template-columns:1fr}
+  .cards .grid,.departments .grid{grid-template-columns:1fr}
+  .main-nav ul{display:none}
+}
